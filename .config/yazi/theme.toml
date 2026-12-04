@@ -1,0 +1,9 @@
+[icon]
+prepend_dirs = [
+  { name = "Books", text = "" },
+  { name = "Minecraft", text = "󰍳" },
+  { name = "ROMs", text = "󱎓" },
+  { name = "Torrents", text = "󰧩" },
+  { name = "Youtube-Material", text = "" },
+  { name = "Youtube-MeTube", text = "" },
+]
