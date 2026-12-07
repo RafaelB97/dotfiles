@@ -122,8 +122,12 @@ runDotfiles() {
   rm -rf .zshrc
   echo ".dotfiles" >> $HOME/.gitignore
   git clone --bare https://github.com/RafaelB97/dotfiles.git $HOME/.dotfiles
-  /usr/bin/git --git-dir=$HOME/.dotfiles --work-tree=$HOME checkout --force
   /usr/bin/git --git-dir=$HOME/.dotfiles --work-tree=$HOME config --local status.showUntrackedFiles no
+
+  /usr/bin/git --git-dir=$HOME/.dotfiles --work-tree=$HOME core.sparseCheckout true
+  /usr/bin/git --git-dir=$HOME/.dotfiles --work-tree=$HOME show HEAD:.dotfiles-profiles/linux > $HOME/.dotfiles/info/sparse-checkout
+
+  /usr/bin/git --git-dir=$HOME/.dotfiles --work-tree=$HOME checkout --force
 }
 
 installNerdfonts() {
