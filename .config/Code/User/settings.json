@@ -9,7 +9,7 @@
     "editor.lineNumbers": "relative",
     "editor.guides.bracketPairs" : true,
     "editor.guides.highlightActiveIndentation" : true,
-    "editor.guides.bracketPairsHorizontal" : "active",
+    "editor.guides.bracketPairsHorizontal": "active",
     "workbench.iconTheme": "catppuccin-mocha",
     "workbench.colorTheme": "Catppuccin Mocha",
     "workbench.tree.indent": 16,
@@ -36,6 +36,11 @@
         "editor.detectIndentation": false
     },
     "[typescript]": {
+        "editor.tabSize": 2,
+        "editor.insertSpaces": true,
+        "editor.detectIndentation": false
+    },
+    "[typescriptreact]": {
         "editor.tabSize": 2,
         "editor.insertSpaces": true,
         "editor.detectIndentation": false
@@ -112,4 +117,9 @@
             "after": ["<Esc>"]
         }
     ],
+    "js/ts.inlayHints.functionLikeReturnTypes.enabled": true,
+    "js/ts.inlayHints.parameterNames.enabled": "literals",
+    "js/ts.inlayHints.parameterTypes.enabled": true,
+    "js/ts.inlayHints.propertyDeclarationTypes.enabled": true,
+    "js/ts.inlayHints.variableTypes.enabled": true,
 }
